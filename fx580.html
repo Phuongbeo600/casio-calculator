@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8">
+        <title>Casino fx-580</title>
+        <link rel="stylesheet" href="phuong.css">
+    </head>
+    <body>
+    <section class="mayTinh">
+        <div class="screen"> 
+        <div class="mode" id="mode">RAD</div>
+       <input id="display" type="text" > 
+        <input id="result" type="text" >
+       </div>
+       <div class="control">
+        <button class="power" id="on" onclick="on()"> On </button>
+        <button class=" left" onclick="moveLeft()"> < </button>
+        <button></button>
+        <button class="right" onclick="moveRight()"> ></button>
+        <button class="power" id="off" onclick="off()"> Off</button>
+       </div>
+       <div class="button-etrxa">
+        <button onclick="addNumber('/')">a/b</button>
+        <button onclick="addNumber('√')">√a</button>
+        <button onclick="addNumber('²')">x²</button>
+        <button onclick="addNumber('^')">^</button>
+        <button onclick="addNumber('log()')">log</button>
+        <button onclick="addNumber('ln()')">ln</button>
+        <button onclick="addNumber('⁻¹')">x⁻¹</button>
+        <button onclick="addNumber('sin()')">sin</button>
+        <button onclick="addNumber('cos()')">cos</button>
+        <button onclick="addNumber('tan()')">tan</button>
+        <button  onclick="toggleMode()">DEG</button>
+        <button  class="luu" onclick="useX()">x</button>
+        <button onclick="saveX()">STO→X</button>
+        <button onclick="addNumber('()')">()</button>
+        <button  onclick="toggleMode()">RAD</button>
+       </div>
+       <div class="buttons">
+        <button onclick="addNumber(7)">7</button>
+        <button  onclick="addNumber(8)">8</button>
+        <button  onclick="addNumber(9)">9</button>
+        <button class="del" onclick="backspace()">DEL</button>
+        <button class="ac" onclick="reset()">AC</button>
+        <button  onclick="addNumber(4)">4</button>
+        <button  onclick="addNumber(5)">5</button>
+        <button  onclick="addNumber(6)">6</button>
+        <button onclick="addNumber('x')">x</button>
+        <button onclick="addNumber(':')">:</button>
+        <button  onclick="addNumber(1)">1</button>
+        <button  onclick="addNumber(2)">2</button>
+        <button  onclick="addNumber(3)">3</button>
+        <button onclick="addNumber('+')">+</button>
+        <button onclick="addNumber('-')">-</button>
+        <button  onclick="addNumber(0)">0</button>
+
+        <button onclick="addNumber('.')">.</button>
+        <button onclick="addNumber('×10^')">×10ˣ</button>
+        <button class="luu" onclick="useANS()">Ans</button>
+        <button id="res" onclick="count()">=</button> 
+       </section>
+    </body>
+    <script src="script.js"></script>
